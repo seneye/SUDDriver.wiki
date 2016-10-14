@@ -1,5 +1,3 @@
-# Activating a seneye slide for your SUD
-
 A seneye slide [seneye slide](https://www.seneye.com/consumables/seneyeplus.html) is required to give pH and NH3 reading from the SUD. 
 The slides have a working life of 30 days from when they are first submerged in water*. Once a slide is activated to the SUD, the SUD will take readings of pH and NH3 for a max of 30 days from the exact time of the activation.
 
