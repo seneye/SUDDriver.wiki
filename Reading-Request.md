@@ -1,4 +1,3 @@
-# Reading Request
 To request a reading, this command needs to sent.
 The results will be sent to the host once the operation has be completed.
 
