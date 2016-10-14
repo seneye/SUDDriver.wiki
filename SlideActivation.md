@@ -22,6 +22,4 @@ If you are not granted access then you can connect your SUD to a windows PC runn
 
 _*The usable life of a seneye slide is 30 days. However, this is with a reading taken no more frequently than every 30 minutes._
 _An increase in the number of readings taken over the 30 days will decrease the life of the slide. Warranties cannot_
-_be provided for the accuracy of the results for pH and NH3 if the number of readings per 30 days exceeds 1 every 30 minutes._ 
-_As a rough guide the life of the slide will decrease proportionally to the increase in the number of readings per month._
-_i.e if take a reading every 15 minutes, the life of the slide will be 15 days._
+_be provided for the accuracy of the results for pH and NH3 if the number of readings per 30 days exceeds 1 every 30 minutes._
