@@ -18,12 +18,10 @@ The SUD must be a seneye Reef Version.
 
 #### IsAKelvin 
 
-A 0 or 1; 1 = is a Kelvin; 0 = Not a Kelvin
+- 1 : Is a Kelvin
+- 0 : Not a Kelvin
 
-If it is "Not a Kelvin" then the colour of the light does not fit to the Kelvin line on the [CIE colourspace](http://answers.seneye.com/en/Seneye_Products/seneye_USB_device/seneye_reef_light_meter_functions/no_kelvin_on_light_readings)
-
-#### Reserved
- --
+If it is "Not a Kelvin" then the color of the light does not fit to the Kelvin line on the [CIE colourspace](http://answers.seneye.com/en/Seneye_Products/seneye_USB_device/seneye_reef_light_meter_functions/no_kelvin_on_light_readings)
 
 #### Kelvin
 
