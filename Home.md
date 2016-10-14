@@ -45,8 +45,15 @@ _i.e if take a reading every 15 minutes, the life of the slide will be 15 days._
 
 
 # Terms of Use
+THE SAMPLE CODE IS PROVIDED “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL PAGERDUTY OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, 
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS 
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) SUSTAINED BY YOU OR A THIRD PARTY,
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT ARISING 
+IN ANY WAY OUT OF THE USE OF THIS SAMPLE CODE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ 
+The Code is not covered by any Seneye Service Level Agreements.
 
-The sample code provided is for example only. We provide no warranties or guarantees as to the robustness of the code 
-when used in a 3rd party application. No support is provided with any development beyond correcting any potential errors 
-found in the examplesAny questions regarding the accuracy of each parameter from a SUD will require to be validated by 
+Any questions regarding the accuracy of each parameter from a SUD will require to be validated by 
 uploading data to seneye.me using either a senye web server (SWS) or through the SCA.
