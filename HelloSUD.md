@@ -1,7 +1,7 @@
 # HelloSUD
 To initialise the device, this command needs to be sent. 
 
-- The front LEDs will be turned off on the SUD,
+- The front LEDs will be turned off on the SUD
 - Offline data stored in the SUD is NOT sent
 - If the device is a seneye Reef light meter output will begin transmitting
 - A reading is NOT sent automatically
