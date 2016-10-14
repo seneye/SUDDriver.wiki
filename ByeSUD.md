@@ -1,9 +1,8 @@
-# ByeSUD
 To return the SUD to its default state, this command needs to be sent. 
 
 - The SUD will go into "normal seneye" mode
 - If the SUD is continued to be powered it will store offline data
-- The orginal light settings will return to the SUD
+- The original light settings will return to the SUD
 
 ## Request
 
