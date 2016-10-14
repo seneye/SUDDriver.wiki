@@ -1,5 +1,4 @@
-# HelloSUD
-To initialise the device, this command needs to be sent. 
+To initialize the device, this command needs to be sent. 
 
 - The front LEDs will be turned off on the SUD
 - Offline data stored in the SUD is NOT sent
@@ -33,14 +32,18 @@ Report 0x00
 |   3     | DEVICETYPE| 1-3  |
 |   4-5   | VERSION   | short|
 |   6-63  | ...       | 0x00 |
+
 #### ACK
 - **True**:
     Initiated correctly (You are talking to the SUD)
 - **False**:
     The device need to connected to a Seneye SCA or a SWS to operate correctly   
 
-#### DEVICETYPE
- 
+#### DEVICE TYPE
+ - 0 : Home
+ - 1 : Pond
+ - 3 : Reef
+
 #### VERSION
 Mayor :  Version / 10000
 Minor :  (Version / 100) % 100)
