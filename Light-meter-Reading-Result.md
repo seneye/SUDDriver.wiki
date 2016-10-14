@@ -1,4 +1,4 @@
-# Light meter Reading Result
+
 The light meter results are sent by the SUD as soon as the SUD is given the ["HELLOSUD"](HelloSUD) command. 
 The SUD must be a seneye Reef Version. 
 
