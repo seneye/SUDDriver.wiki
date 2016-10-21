@@ -6,7 +6,7 @@ The SUD must be a seneye Reef Version.
 ## Response
 
 |  Byte   |   Code    |  
-|---------|:---------:| 
+|:-------:|:---------:| 
 |   0     | IsAKelvin | 
 | 1 - 11  | Reserved  | 
 | 12 - 15 | Kelvin    | 
