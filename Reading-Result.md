@@ -1,19 +1,23 @@
-To request a reading, this command needs to sent.
-The results will be sent to the host once the operation has be completed.
-
 ## Response
 
 |  Byte   |   Code    |  
-|---------|:---------:| 
+|:-------:|:---------:| 
 |   3-0   |     TS    | 
 |   4     | **FLAG1** |  
 |   5     | **FLAG2** |  
 |   6     | reserved  | 
 |   7     | reserved  |  
-|   9-8   |    pH     | 
-|   11-10 |    NH3    |   
-|   15-12 |     T     |    
-|   31-16 | reserved  |    
+|  8 - 9  |    pH     | 
+| 10 - 11 |    NH3    |   
+| 12 - 15 |     T     |    
+| 16 - 39 | reserved  | 
+| 40 - 43 | Kelvin    | 
+| 44 - 47 |    X      |   
+| 48 - 51 |    Y      |    
+| 52 - 55 |   PAR     |   
+| 56 - 59 |   LUX     |   
+| 60      |   PUR     |
+| 61      |   0       |   
 
 ### TS
 The unix timestamp at the moment of reading. [More info](https://en.wikipedia.org/wiki/Unix_time)
