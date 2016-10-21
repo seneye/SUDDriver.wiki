@@ -33,7 +33,7 @@ Each seneye device has a unique 32 character serial number to identify it. This 
 A seneye slide [seneye slide](https://www.seneye.com/consumables/seneyeplus.html) is required to give pH and NH3 reading from the SUD. 
 The slides have a working life of 30 days from when they are first submerged in water***. 
 
-For a SUD to output pH and NH3 values, a valid slide code must be [activated](SlideActivation) to it.
+For a SUD to output pH and NH3 values, a valid slide code must be [activated](Activating a seneye slide for your SUD) to it.
 
 
 
