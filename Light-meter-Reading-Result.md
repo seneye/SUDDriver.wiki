@@ -14,7 +14,8 @@ The SUD must be a seneye Reef Version.
 | 20 - 23 |    Y      |    
 | 24 - 27 |   PAR     |   
 | 28 - 31 |   LUX     |   
-
+| 32      |   PUR     |
+| 33 - 63 |   0       |      
 
 #### IsAKelvin 
 
@@ -38,3 +39,7 @@ Direct integer value of the PAR output
 #### LUX
 
 Direct integer value of the LUX output
+
+#### PUR
+
+Direct percentage value of the PUR 
