@@ -28,6 +28,8 @@ The "vendor ID" (VID) and "Product ID" (PID) are required to find the SUD when i
 
 Each seneye device has a unique 32 character serial number to identify it. This accessed by reading the USD descriptor.
 
+The minimum firmware version is v2.0.14.
+
 # Activating A Slide
 
 A seneye slide [seneye slide](https://www.seneye.com/consumables/seneyeplus.html) is required to give pH and NH3 reading from the SUD. 
