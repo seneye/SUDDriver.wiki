@@ -24,7 +24,7 @@ HID is widely supported with many OS and drivers are often avalible which will e
 The "vendor ID" (VID) and "Product ID" (PID) are required to find the SUD when it is connected on USB. These are below:
 
 - (VID)  :  **9463** __0x24F7__
-- (PID) : **8707** __0x2203__
+- (PID) : **8708** __0x2204__
 
 Each seneye device has a unique 32 character serial number to identify it. This accessed by reading the USD descriptor.
 
