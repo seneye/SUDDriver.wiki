@@ -4,6 +4,7 @@ The results will be sent to the host once the operation has be completed.
 ## Request
 
 Report 0x00
+
 |  Byte   |   Code    |   HEX     |
 |---------|:---------:|:---------:|
 |   0     |     R     |   0x72    |
