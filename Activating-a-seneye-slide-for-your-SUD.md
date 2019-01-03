@@ -9,12 +9,12 @@ This is required so that that any firmware updates can be completed and the devi
 
 A slide code is [activated](http://answers.seneye.com/en/Seneye_Products/seneye_slide_NH3_pH/registering_your_seneye_slide) on your seneye.me account.
 
-## Retrieving a Slide Code
+## Retrieving a Slide Code - requires seneye partner scheme
 
-Slide codes are retrieved from an API hosted on the seneye cloud. In order to use it, your account will need activating to allow permission. 
-You can request access to this by [E-mail](mailto:support@seneye.com) by asking for "SUD Developer Access" and we will send you the terms and conditions to be sent to you for agreement.
-
-If you are not granted access then you can connect your SUD to a windows PC running the SCA and the SUD will sync a slide code.
+Slide codes can be retrieved from an API hosted on the seneye cloud. In order to use it, your account will need activating to allow permission.
+This feature can be made available to companies and organizations requiring deeper levels of integration via our partner schemes.
+You can request access to this by E-mail by asking for "SUD Developer Access" and we will send you the terms and conditions for an agreement.
+If you are not granted access then you can still connect your SUD to a Windows PC running the SCA and the SUD will sync a slide code. 
 
 -----------
 
