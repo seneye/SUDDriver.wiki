@@ -11,13 +11,13 @@ A slide code is [activated](http://answers.seneye.com/en/Seneye_Products/seneye_
 
 ## Retrieving a Slide Code - requires seneye partner scheme
 
-Slide codes can be retrieved from an API hosted on the seneye cloud. In order to use it, your account will need activating to allow permission.
-
 This feature can be made available to companies and organizations requiring deeper levels of integration via our partner schemes.
 
-You can request access to this by E-mail by asking for "SUD Developer Access" and we will send you the terms and conditions for an agreement.
+Our partner schemes are set up for business to business only with the intention for businesses to utilize the seneye systems with a mass amount of devices.
 
-If you are not granted access then you can still connect your SUD to a Windows PC running the SCA and the SUD will sync a slide code. 
+If you are a business or organization interested in our partner schemes please contact us via email at support@seneye.com with your business registration number.
+
+If you are not a part of a partner scheme then you can still connect your SUD to a Windows PC running the SCA and the SUD will sync a slide code.
 
 -----------
 
